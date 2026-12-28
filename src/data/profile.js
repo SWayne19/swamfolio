@@ -16,7 +16,7 @@ export const profile = {
 };
 
 export const approach = [
-  "I build web applications that are fast, secure and made to last. Using Vue, Laravel and AI-assisted workflows, I make sure every layer works smoothly, from the database to the UI.",
+  "I build web applications that are fast, secure and made to last. I work with Vue and Laravel, and keep growing my skills through hands-on practice with React, Node.js and Express.js.",
   "Whether it's a landing page, an internal dashboard or a full product, I design and develop with a focus on clarity, performance and maintainability.",
 ];
 
@@ -60,6 +60,9 @@ export const tools = [
   { name: "Tailwind", icon: "/images/tools/tailwind.svg" },
   { name: "Bootstrap", icon: "/images/tools/bootstrap.svg" },
   { name: "Vue", icon: "/images/tools/vue.svg" },
+  { name: "React", icon: "/images/tools/react.svg" },
+  { name: "Node.js", icon: "/images/tools/nodejs.svg" },
+  { name: "Express.js", icon: "/images/tools/expressjs.svg" },
   { name: "Inertia", icon: "/images/tools/inertia.svg" },
   { name: "Laravel", icon: "/images/tools/laravel.svg" },
   { name: "MySQL", icon: "/images/tools/mysql.svg" },
@@ -72,13 +75,13 @@ const icon = (name) => tools.find((t) => t.name === name)?.icon;
 export const toolbox = [
   {
     title: "Frontend",
-    text: "Component-driven interfaces with Vue 3, the Composition API and Tailwind CSS.",
-    icons: [icon("Vue"), icon("Tailwind"), icon("JavaScript")],
+    text: "Building component-driven interfaces with Vue 3 and practicing React alongside Tailwind CSS.",
+    icons: [icon("Vue"), icon("React"), icon("Tailwind")],
   },
   {
     title: "Backend",
-    text: "Laravel APIs and Inertia apps with clean architecture, policies and validation.",
-    icons: [icon("Laravel"), icon("PHP"), icon("Inertia")],
+    text: "Building with Laravel and practicing backend development with Node.js and Express.js.",
+    icons: [icon("Laravel"), icon("Node.js"), icon("Express.js")],
   },
   {
     title: "Data",
@@ -99,7 +102,7 @@ export const faqs = [
   },
   {
     q: "What's your core tech stack?",
-    a: "Vue 3 with the Composition API and Tailwind CSS on the frontend, Laravel and Inertia.js on the backend, and PostgreSQL or MySQL for data. I also use Git and AI-assisted tooling day to day.",
+    a: "My main stack is Vue 3, Tailwind CSS, Laravel and Inertia.js, with PostgreSQL or MySQL for data. I'm also learning and practicing React, Node.js and Express.js, and use Git and AI-assisted tooling day to day.",
   },
   {
     q: "Where are you based?",

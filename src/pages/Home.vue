@@ -11,8 +11,8 @@
               <span class="hero-line block text-muted">database to UI.</span>
             </h1>
             <p class="hero-in mt-8 max-w-md text-pretty text-base leading-relaxed text-muted sm:text-lg">
-              I'm {{ profile.name }}, a full stack developer building fast, reliable web applications with Vue and
-              Laravel.
+              I'm {{ profile.name }}, a full stack developer building with Vue and Laravel, and growing my skills in
+              React, Node.js and Express.js through hands-on practice.
             </p>
             <div class="hero-in mt-8 flex flex-wrap gap-3">
               <a href="#contact" @click.prevent="scrollToTarget('contact')" class="btn btn-solid">
@@ -72,9 +72,9 @@
         <div data-reveal="0.16" class="panel flex flex-col gap-8 p-6 sm:p-8 lg:col-span-3">
           <div>
             <p class="eyebrow">Frontend</p>
-            <p class="mt-3 text-sm leading-relaxed text-muted">Responsive, accessible interfaces in Vue 3 and Tailwind.</p>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Building responsive interfaces with Vue 3 and practicing React.</p>
             <div class="mt-4 flex gap-2">
-              <span v-for="t in ['Vue', 'Tailwind', 'JavaScript']" :key="t"
+              <span v-for="t in ['Vue', 'React', 'Tailwind']" :key="t"
                 class="flex h-11 w-11 items-center justify-center rounded-xl bg-raised" :title="t">
                 <img :src="toolIcon(t)" :alt="t" class="h-5 w-5" />
               </span>
@@ -82,9 +82,9 @@
           </div>
           <div class="border-t border-line pt-8">
             <p class="eyebrow">Backend</p>
-            <p class="mt-3 text-sm leading-relaxed text-muted">Secure Laravel APIs backed by well-modelled data.</p>
+            <p class="mt-3 text-sm leading-relaxed text-muted">Laravel experience, with hands-on practice in Node.js and Express.js.</p>
             <div class="mt-4 flex gap-2">
-              <span v-for="t in ['Laravel', 'PostgreSQL', 'MySQL']" :key="t"
+              <span v-for="t in ['Laravel', 'Node.js', 'Express.js']" :key="t"
                 class="flex h-11 w-11 items-center justify-center rounded-xl bg-raised" :title="t">
                 <img :src="toolIcon(t)" :alt="t" class="h-5 w-5" />
               </span>
