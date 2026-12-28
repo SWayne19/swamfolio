@@ -12,7 +12,7 @@ export const profile = {
   utcOffset: "UTC +6:30",
   linkedin: "https://www.linkedin.com/in/swam-pyae-88aa96369",
   github: "https://github.com/SWayne19",
-  photo: "/images/profile/profile.jpg",
+  photo: "/images/profile/profile.jpeg",
 };
 
 export const approach = [
