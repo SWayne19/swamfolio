@@ -11,8 +11,9 @@
               <span class="hero-line block text-muted">database to UI.</span>
             </h1>
             <p class="hero-in mt-8 max-w-md text-pretty text-base leading-relaxed text-muted sm:text-lg">
-              I'm {{ profile.name }}, a full stack developer building with Vue and Laravel, and growing my skills in
-              React, Node.js and Express.js through hands-on practice.
+              I'm {{ profile.name }}, a full stack developer building reliable web applications from thoughtful,
+              responsive interfaces to robust backend systems. I enjoy turning ideas into useful products with a
+              focus on clear design, maintainable code and real-world needs.
             </p>
             <div class="hero-in mt-8 flex flex-wrap gap-3">
               <a href="#contact" @click.prevent="scrollToTarget('contact')" class="btn btn-solid">
