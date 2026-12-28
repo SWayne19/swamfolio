@@ -70,7 +70,7 @@ import { scrollToTarget, setScrollLocked } from "../composables/useLenis";
 const links = [
   { name: "About", id: "about" },
   { name: "Work", id: "work" },
-  { name: "Role", id: "experience" },
+  { name: "Experience", id: "experience" },
   { name: "FAQ", id: "faq" },
 ];
 

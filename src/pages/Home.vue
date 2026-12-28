@@ -162,11 +162,11 @@
       </div>
     </section>
 
-    <!-- ==================== ROLE ==================== -->
+    <!-- ==================== EXPERIENCE ==================== -->
     <section id="experience" class="shell py-20 sm:py-32">
       <div class="grid gap-8 lg:grid-cols-12">
         <div class="lg:col-span-3">
-          <p class="eyebrow lg:pt-3">Role</p>
+          <p class="eyebrow lg:pt-3">Experience</p>
         </div>
         <div class="lg:col-span-9">
           <h2 data-reveal class="max-w-2xl text-balance text-[clamp(2rem,4vw,3.5rem)] font-medium leading-[1.05] tracking-[-0.04em]">
